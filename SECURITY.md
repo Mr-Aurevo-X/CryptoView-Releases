@@ -33,29 +33,29 @@ Builds officielles uniquement : Releases de CryptoView-Releases. Les forks modif
 
 ## Threat model
 
-**In scope:** issues in the **official CryptoView builds** that could lead to unexpected network egress, script injection from feed content, requests to local or private addresses, path traversal, or reading local data **beyond** the intended feed, market, translation and version calls.
+**In scope:** issues in **this** repository's code that could lead to unexpected network egress, script injection from feed content, requests to local or private addresses, path traversal, or reading local data **beyond** the intended feed, market, translation and version calls.
 
 **Out of scope:** malware already on the machine, fake builds from third parties, Windows / SmartScreen on unsigned binaries, outages or content of third-party feeds and APIs, market data accuracy, misuse of features the user explicitly starts.
 
-**Dans le périmètre :** failles des **builds officiels** (sortie réseau inattendue, injection de script depuis un flux, requête vers une adresse locale ou privée, traversal, fuite locale hors usage prévu).  
+**Dans le périmètre :** failles de **ce** dépôt (sortie réseau inattendue, injection de script depuis un flux, requête vers une adresse locale ou privée, traversal, fuite locale hors usage prévu).  
 **Hors périmètre :** malware déjà présent, faux builds ailleurs, SmartScreen (binaire non signé), pannes ou contenu des flux et API tiers, exactitude des cours, actions que tu lances volontairement.
 
 ## Reporting / Signalement
 
-Prefer a **private GitHub Security Advisory** on the release repository:  
-https://github.com/Mr-Aurevo-X/CryptoView-Releases/security/advisories/new
+Prefer a **private GitHub Security Advisory** on the source repository:  
+https://github.com/Mr-Aurevo-X/ViewKit/security/advisories/new
 
 Do **not** open a public issue or pull request with exploit details.  
 Préférez une **advisory privée** GitHub. Ne publiez pas de détails d'exploit en issue / PR.
 
 ## Hardening (high level)
 
-- Strict Content Security Policy: the window loads only its own files; network calls go through Rust
-- Feed URLs must be public HTTPS hosts (no localhost, private address or credentials); market, translation and GitHub hosts are allowlisted
+- Strict Content Security Policy in `apps/cryptoview/src-tauri/tauri.conf.json` (ViewKit): the window loads only its own files; network calls go through Rust
+- Feed URLs must be public HTTPS hosts (no localhost, private address or credentials); market, translation and GitHub hosts are allowlisted in `apps/cryptoview/src-tauri/src/lib.rs` (ViewKit)
 - Feed text is shown as text, never injected as HTML
 - External links open in the default browser, HTTPS only, never inside the app window; the release link shown by the version check must point to `Mr-Aurevo-X/CryptoView-Releases`
 - No in-app download or install of updates
 
 ## Dependencies
 
-Third-party dependencies are tracked in the private source repository; this repository only hosts the installers and legal texts.
+Review Dependabot / dependency alerts when enabled on this repository.
