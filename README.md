@@ -1,5 +1,7 @@
 # CryptoView — Mr-Aurevo-X
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
+
 A local crypto reader for Windows: cross-checked news, prices in euros (table or bubbles), coin sheets, market research and the Fear & Greed index. Void Glow theme, French and English interface.
 
 **Windows 10 / 11 · 64-bit** · PolyForm Noncommercial 1.0.0 · **unsigned** installer (SmartScreen may warn).
@@ -50,9 +52,12 @@ CryptoView is a reading tool. It gives no investment advice, no buy or sell reco
 
 ## License
 
-Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
+CryptoView is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE): free for personal, non-commercial use. Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
 
-[PolyForm Noncommercial 1.0.0](LICENSE) — free for personal, non-commercial use (French summary: [LICENSE.fr.md](LICENSE.fr.md)). Terms of use: [CGU.md](CGU.md) (French). Privacy: [PRIVACY.md](PRIVACY.md). Trademarks: [TRADEMARK.md](TRADEMARK.md). Required notice: [NOTICE](NOTICE).
+- [LICENSE](LICENSE) — full license text (French summary: [LICENSE.fr.md](LICENSE.fr.md))
+- [NOTICE](NOTICE) — required notice and third-party credits
+- [TRADEMARK.md](TRADEMARK.md) — names and marks
+- [TERMS.md](TERMS.md) — terms of use · [PRIVACY.md](PRIVACY.md) — privacy · [SECURITY.md](SECURITY.md) — security policy
 
 Titles, excerpts, logos and project names belong to their authors. Market data: CoinGecko. Fear & Greed index: alternative.me.
 

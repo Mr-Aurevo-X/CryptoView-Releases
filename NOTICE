@@ -1,3 +1,13 @@
+Required Notice: Copyright (c) 2026 Mr-Aurevo-X. https://github.com/Mr-Aurevo-X
+
 Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
 
-Required Notice: Copyright (c) 2026 Mr-Aurevo-X. https://github.com/Mr-Aurevo-X
+This software is licensed under the PolyForm Noncommercial License 1.0.0.
+See the LICENSE file for the full terms.
+
+Third-party credits:
+- Market data, coin sheets and coin logos: CoinGecko (https://www.coingecko.com), under its own terms.
+- Fear & Greed index: alternative.me (https://alternative.me/crypto/fear-and-greed-index/), under its own terms.
+- Translation: MyMemory (https://mymemory.translated.net), under its own terms.
+- News titles and excerpts belong to their publishers; each story links to its original.
+- Built with Tauri, React and Microsoft WebView2, which remain under their upstream licenses.
