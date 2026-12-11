@@ -11,6 +11,8 @@ Source: private repository (development only). This repository only hosts the in
 
 ---
 
+![CryptoView](docs/screenshots/ui.png)
+
 ## What it does
 
 - **Journal** — public crypto news feeds, grouped and cross-checked across outlets, in four desks: Markets, Bitcoin, Ethereum & altcoins, Regulation. Sponsored posts, presales, buying guides and “price predictions” are filtered out. Excerpts are quoted as published, never rewritten.
