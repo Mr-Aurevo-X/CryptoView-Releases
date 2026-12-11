@@ -1,26 +1,29 @@
-# Trademark policy — Mr-Aurevo-X / PC Command
+# Trademark policy — CryptoView / Mr-Aurevo-X
 
-Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
+Copyright (C) 2026 Mr-Aurevo-X
 
-The PolyForm Noncommercial License 1.0.0 does **not** grant trademark rights.
+The code is free software under the GNU General Public License, version 3 or later (`LICENSE`). The GPL does **not** grant trademark rights: as allowed by its section 7, this policy declines to grant rights to the names and logos below and asks modified versions to be marked as different from the original.
 
-## Names and marks
-
-The following are reserved to Mr-Aurevo-X:
+## Names and marks reserved to Mr-Aurevo-X
 
 - **Mr-Aurevo-X**
-- **PC Command**
-- Product names of the official hubs and standalones (Hub Système / Network / Security / Utilities, Opti, GameChangelog, vitrine apps)
-- Official logos, icons (`brand-icon`, app marks), and the in-app support buttons (Discord / dons crypto)
+- **CryptoView**
+- The **VoidGlow** interface name
+- The official CryptoView icons and logos (`apps/cryptoview/public/favicon.png` (ViewKit), `apps/cryptoview/src-tauri/icons/` (ViewKit))
 
-## Permitted non-commercial forks
+## Copies and forks
 
-If you modify and redistribute the software under the LICENSE (non-commercial only):
+You may copy, modify and redistribute the code under the GPL. In addition:
 
-1. Keep every copyright notice, SPDX header, and `Required Notice` line.
-2. **Remove** all branding above: names, logos, icons, window titles that imply official origin, and donation / Discord buttons.
-3. Do not present the fork as an official Mr-Aurevo-X or PC Command product.
-4. Do not use confusingly similar names.
+1. Unmodified copies of an official build may keep the names and logos.
+2. A modified version **must remove** the names and logos above (names, icons, window titles, installer branding) and must not present itself as an official Mr-Aurevo-X product.
+3. Do not use confusingly similar names.
+4. You are **asked**, but not required, to replace links that point to Mr-Aurevo-X support or contact channels (for example Discord or donation links) with your own.
+5. Keep the copyright notices, SPDX headers and legal texts, as the GPL requires.
+
+## Third-party marks
+
+Names of coins, projects, companies, publications and platforms shown in the app (for example CoinGecko, alternative.me and the outlets listed in `apps/cryptoview/src/lib/feeds.ts` (ViewKit)) are trademarks of their respective owners. They are used only to identify the subject or the source of a story (nominative use). Their presence implies no affiliation, sponsorship, or endorsement.
 
 ## Contact
 

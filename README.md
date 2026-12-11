@@ -1,66 +1,60 @@
-# CryptoView — Mr-Aurevo-X
+# CryptoView
 
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
+[![CryptoView version](https://img.shields.io/github/v/release/Mr-Aurevo-X/CryptoView-Releases?style=flat-square&label=&color=e53935)](https://github.com/Mr-Aurevo-X/CryptoView-Releases/releases/latest)
+[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square)](LICENSE)
+[![Platform: Windows 10/11 x64](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-555?style=flat-square)](#download)
 
-A local crypto reader for Windows: cross-checked news, prices in euros (table or bubbles), coin sheets, market research and the Fear & Greed index. Void Glow theme, French and English interface.
+A local crypto journal for Windows: news, prices, coin pages and market analyses, read straight from public sources. No price prediction, no investment advice.
 
-**Windows 10 / 11 · 64-bit** · PolyForm Noncommercial 1.0.0 · **unsigned** installer (SmartScreen may warn).
-
-Release: [Latest](https://github.com/Mr-Aurevo-X/CryptoView-Releases/releases/latest) → `CryptoView_<version>_x64-setup.exe`  
-Source: private repository (development only). This repository only hosts the installers and the legal texts.
-
----
+This repository hosts the official installers. The source code is in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit) (`apps/cryptoview`).
 
 ![CryptoView](docs/screenshots/ui.png)
 
-## What it does
+## Features
 
-- **Journal** — public crypto news feeds, grouped and cross-checked across outlets, in four desks: Markets, Bitcoin, Ethereum & altcoins, Regulation. Sponsored posts, presales, buying guides and “price predictions” are filtered out. Excerpts are quoted as published, never rewritten.
-- **Prices** — top 100 coins by market cap from CoinGecko, in EUR: 1h / 24h / 7d moves, market cap, volume, 7-day sparkline, favourites. Two views: a **table**, or **bubbles** sized by price change or market cap (green up, red down; click a bubble to open its sheet).
-- **Coin sheets** — price chart (24h to 1 year), key figures, description, official links, related news. **Strong points** and **points to watch** are computed from the public figures only (rank, age, capped supply, liquidity, pending unlocks, distance to all-time high) — no opinion added.
-- **Pros** — the Fear & Greed index over 30 days, and market research published by Coin Metrics, Ecoinometrics, CoinShares Research, ARK Invest, Arthur Hayes and Lyn Alden, with a link to each original.
+A local crypto journal: news, prices, coin pages and market analyses. No price prediction, no investment advice.
 
-Follows, favourites and settings stay on your computer. No account, no wallet, no exchange login, no telemetry.
+- **Journal**: grouped and cross-checked news in four desks: Markets, Bitcoin, Ethereum & altcoins, Regulation. Sponsored content, presales, buying guides and "price predictions" are filtered out.
+- **Prices**: the top 100 coins by market cap, in euros (CoinGecko), as a table or as bubbles. Favourites, total market cap and BTC · ETH dominance. Refreshed every two minutes.
+- **Coins**: one coin in detail: charts, key figures, description, official links, and the journal stories that mention it. Its *landmarks* and *points of caution* each apply a fixed, displayed rule to the coin's figures, with no added opinion.
+- **Pros**: the Fear & Greed index (alternative.me) over 30 days, then market analyses from named authors, each with its point of view stated.
+- **More**: Week, Actors, Following, Glossary, Charter, Settings (source health, up to 20 personal RSS or Atom feeds).
 
-## Install
+CryptoView is a reading tool, not investment advice nor a crypto-asset service provider. Crypto-assets are highly volatile: you can lose all or part of your capital.
 
-1. Download `CryptoView_<version>_x64-setup.exe` from [Releases](https://github.com/Mr-Aurevo-X/CryptoView-Releases/releases/latest).
-2. Run it and follow the installer, then start **CryptoView** from the Start menu.
-3. To update, run the newer installer over the existing install.
+## Download
 
-If SmartScreen shows “Windows protected your PC”: *More info* → *Run anyway*. The binaries are not Authenticode-signed; this is a reputation warning, not an antivirus verdict.
+1. Download `CryptoView_<version>_x64-setup.exe` from the [latest release](https://github.com/Mr-Aurevo-X/CryptoView-Releases/releases/latest).
+2. Check its SHA-256 against the one given in the release note:
 
-### Requirements
+   ```powershell
+   Get-FileHash .\CryptoView_0.4.0_x64-setup.exe -Algorithm SHA256
+   ```
 
-- **WebView2 Runtime** — already present on an up-to-date Windows 10 / 11. Otherwise the installer fetches it, or:
+3. Run it, then start **CryptoView** from the Start menu. To update, run the newer installer over the existing install.
 
-```powershell
-winget install -e --id Microsoft.EdgeWebView2Runtime
-```
+Windows 10 or 11, x64, with the WebView2 Runtime (already present on an up-to-date Windows; otherwise `winget install -e --id Microsoft.EdgeWebView2Runtime`). The installer is not Authenticode-signed: if SmartScreen shows "Windows protected your PC", choose *More info* → *Run anyway*. That is a reputation warning, not an antivirus verdict.
 
-- An **Internet connection** (news feeds, CoinGecko prices, Fear & Greed index).
+**Updates.** CryptoView reads the latest release of this repository through the GitHub API. If it is newer, a banner links to the release page. Nothing is downloaded or installed automatically; the check can be turned off in Settings.
 
-## Updates
+## Privacy
 
-At launch, CryptoView reads the latest release of this repository on `api.github.com` (read-only). If it is newer, a banner offers a link to the release page. Nothing is downloaded or installed automatically. The check can be turned off in *Settings › Updates*; the setting is shared with the other Mr-Aurevo-X apps.
+No account, no telemetry, no Mr-Aurevo-X server. Every request goes straight from your computer to a public feed or data provider, which sees your IP address. [PRIVACY.md](PRIVACY.md) lists every host the app contacts, what stays on your computer and how to delete it all.
 
-## Network
+## Build from source
 
-Public news feeds, `api.coingecko.com` and `coin-images.coingecko.com` (prices, sheets, logos), `api.alternative.me` (Fear & Greed), `api.mymemory.translated.net` (only when a title or excerpt is translated), `api.github.com` (release check). Details in [PRIVACY.md](PRIVACY.md).
+See the [ViewKit README](https://github.com/Mr-Aurevo-X/ViewKit#build-from-source): `npm install`, `npm run check`, then `npm run installer` in `apps/cryptoview`.
 
-## Not investment advice
+## Security / Contributing
 
-CryptoView is a reading tool. It gives no investment advice, no buy or sell recommendation and no price prediction, and it is not a crypto-asset service provider. Research in the Pros tab is the opinion of its authors. Crypto-assets are highly volatile: you can lose all or part of your capital.
+Issues are welcome (bugs, ideas). Pull requests are not accepted. Security issues: see [SECURITY.md](SECURITY.md) (private reporting). Please open issues in [ViewKit](https://github.com/Mr-Aurevo-X/ViewKit/issues) ([CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## License
 
-CryptoView is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE): free for personal, non-commercial use. Copyright (c) 2026 Mr-Aurevo-X. All rights reserved.
+Copyright (C) 2026 Mr-Aurevo-X. CryptoView is free software under the [GNU General Public License v3.0 or later](LICENSE), provided as is, without warranty of any kind. See [NOTICE](NOTICE), [TERMS.md](TERMS.md), [TRADEMARK.md](TRADEMARK.md) (names and logos are not covered by the GPL) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). An unofficial French note is in [LICENSE.fr.md](LICENSE.fr.md).
 
-- [LICENSE](LICENSE) — full license text (French summary: [LICENSE.fr.md](LICENSE.fr.md))
-- [NOTICE](NOTICE) — required notice and third-party credits
-- [TRADEMARK.md](TRADEMARK.md) — names and marks
-- [TERMS.md](TERMS.md) — terms of use · [PRIVACY.md](PRIVACY.md) — privacy · [SECURITY.md](SECURITY.md) — security policy
+Versions 0.3.1 and earlier were released under the PolyForm Noncommercial License 1.0.0 and remain under that license.
 
-Titles, excerpts, logos and project names belong to their authors. Market data: CoinGecko. Fear & Greed index: alternative.me.
+---
 
-Read-only distribution: no pull requests, no issues, no external contributions.
+[mr-aurevo-x.github.io](https://mr-aurevo-x.github.io)
